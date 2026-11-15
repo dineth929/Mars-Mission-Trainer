@@ -1,0 +1,19 @@
+[
+  {"id": "2023-02-17", "date": "2023-02-17", "class": "X2.2", "source": "NASA DONKI (archived)"},
+  {"id": "2023-12-14-a", "date": "2023-12-14", "class": "X2.8", "source": "NASA DONKI (archived)"},
+  {"id": "2023-12-14-b", "date": "2023-12-14", "class": "M5.8", "source": "NASA DONKI (archived)"},
+  {"id": "2024-02-22-a", "date": "2024-02-22", "class": "X6.3", "source": "NASA DONKI (archived)"},
+  {"id": "2024-02-22-b", "date": "2024-02-22", "class": "M4.8", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-10-a", "date": "2024-05-10", "class": "X3.9", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-10-b", "date": "2024-05-10", "class": "M5.9", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-11-a", "date": "2024-05-11", "class": "X5.8", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-11-b", "date": "2024-05-11", "class": "M8.8", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-12-a", "date": "2024-05-12", "class": "X1.0", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-12-b", "date": "2024-05-12", "class": "M4.8", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-14-a", "date": "2024-05-14", "class": "X8.7", "source": "NASA DONKI (archived)"},
+  {"id": "2024-05-14-b", "date": "2024-05-14", "class": "M6.6", "source": "NASA DONKI (archived)"},
+  {"id": "2024-10-01-a", "date": "2024-10-01", "class": "X7.1", "source": "NASA DONKI (archived)"},
+  {"id": "2024-10-01-b", "date": "2024-10-01", "class": "M1.5", "source": "NASA DONKI (archived)"},
+  {"id": "2024-10-03-a", "date": "2024-10-03", "class": "X9.0", "source": "NASA DONKI (archived)"},
+  {"id": "2024-10-03-b", "date": "2024-10-03", "class": "M6.7", "source": "NASA DONKI (archived)"}
+]

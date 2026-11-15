@@ -1,0 +1,6 @@
+# Game
+pygame-ce>=2.5
+
+# Browser version (stream_server.py)
+Flask>=3.0
+Pillow>=10.0

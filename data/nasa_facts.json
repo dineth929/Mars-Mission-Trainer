@@ -1,0 +1,66 @@
+{
+"moxie": {
+    "text": "Since Perseverance landed on Mars in 2021, its MOXIE experiment has made a total of 122 grams of oxygen from the carbon dioxide in Mars's air. That's about what a small dog breathes in 10 hours. At its best, MOXIE made 12 grams of oxygen an hour.",
+    "source": "NASA Perseverance rover, MOXIE experiment (mars.nasa.gov)"
+  },
+  "mars_ice": {
+    "text": "Mars has lots of water ice under its surface. NASA's Phoenix lander dug up and photographed ice in 2008. Future astronauts would have to dig it up and melt it, which takes energy.",
+    "source": "NASA Phoenix lander"
+  },
+  "perchlorates": {
+    "text": "NASA's Phoenix lander found chemicals called perchlorates in Martian soil. They can be harmful to people, so the soil must be washed before plants can grow in it.",
+    "source": "NASA Phoenix lander"
+  },
+  "opportunity_dust": {
+    "text": "In 2018 a giant dust storm blocked so much sunlight that NASA's solar-powered Opportunity rover lost power and stopped talking to Earth.",
+    "source": "NASA Opportunity rover (science.nasa.gov)"
+  },
+  "iss_water": {
+    "text": "The International Space Station recycles about 98% of its water, even from sweat and urine. On Mars there is no quick resupply, so recycling matters even more.",
+    "source": "NASA International Space Station (nasaemployees.com)"
+  },
+  "soil_curiosity": {
+    "text": "NASA's Curiosity rover drilled into rock in Gale Crater and found that Mars once had a lake with conditions that could have supported tiny living things.",
+    "source": "NASA Curiosity rover"
+  },
+  "ingenuity": {
+    "text": "NASA's Ingenuity helicopter made the first powered flight on another planet on April 19, 2021, and went on to fly 72 times.",
+    "source": "NASA Ingenuity Mars Helicopter (science.nasa.gov)"
+  },
+  "lava_tubes": {
+    "text": "Orbiters have photographed deep pits on Mars that may lead into caves. Scientists think caves could shield future crews from radiation, but exploring them would use lots of air and power.",
+    "source": "NASA Mars Reconnaissance Orbiter"
+  },
+  "signal_delay": {
+    "text": "A radio signal takes between about 3 and 22 minutes to travel between Mars and Earth, depending on where the planets are. Astronauts can't just ask for help.",
+    "source": "NASA Mars Exploration Program (nasa.gov)"
+  },
+  "rest": {
+    "text": "On the International Space Station, the crew's schedule includes time to sleep and about two hours of exercise a day to keep bones and muscles strong. Rest keeps astronauts healthy on long missions.",
+    "source": "NASA International Space Station"
+  },
+  "dust_storm_power": {
+    "text": "Mars dust storms can last for weeks and sometimes cover the whole planet, so solar panels get very little light. Missions save power until the sky clears.",
+    "source": "NASA Mars Exploration Program"
+  },
+  "thin_air": {
+    "text": "Mars's air is less than 1% as thick as Earth's, so a dust storm can't knock over a base like in the movies. The real problem is that dust blocks sunlight and clogs equipment.",
+    "source": "NASA Mars Exploration Program (grc.nasa.gov)"
+  },
+  "insight_dust": {
+    "text": "Dust slowly covered the solar panels of NASA's InSight lander until it ran out of power. The mission ended in December 2022.",
+    "source": "NASA InSight lander (nasa.gov)"
+  },
+  "rad_surface": {
+    "text": "NASA's Curiosity rover measured about 0.6 millisieverts of radiation per day on the surface of Mars, and around three times more on the trip there. (A millisievert is a unit that measures radiation dose.) Mars has no global magnetic field and only a thin atmosphere, so astronauts would need shielded shelters.",
+    "source": "NASA Curiosity rover, RAD instrument"
+  },
+  "safe_mode": {
+    "text": "During strong solar storms, spacecraft are often put into 'safe mode', which turns off non-essential systems to protect their electronics.",
+    "source": "NASA Space Weather"
+  },
+  "flare_scale": {
+    "text": "Solar flares are ranked A, B, C, M and X. Each letter is 10 times stronger than the one before it, so an X-class flare is 10 times stronger than an M-class flare.",
+    "source": "NASA Space Weather / DONKI"
+  }
+}
