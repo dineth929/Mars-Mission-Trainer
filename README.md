@@ -138,3 +138,6 @@ See `data/DATA_README.md` for how to check a flare.
 | Other devices can't connect | Don't use `--local`, allow the firewall prompt, and use the IP address printed in the terminal |
 | Port already in use | Pick another one: `python stream_server.py --port 9000` |
 | Want to start over | Press **RESET** on the home screen, or stop the server and delete `database/game.db` |
+
+## Demo
+https://youtu.be/gwqILmjtYXI
